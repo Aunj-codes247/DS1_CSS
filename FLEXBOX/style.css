@@ -1,0 +1,19 @@
+.container{
+    /* justify content is for the horizontal spacing and alignment   */
+    /* and align itms in the vertical aligenment  */
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 200px;
+    width: 400px;
+    background-color: blue;
+}
+.item{
+    height: 100px;
+    width: 250px;
+    border: 1px solid black;
+
+}
+
+/* box sahdow 
+horizontal and vertical and  */

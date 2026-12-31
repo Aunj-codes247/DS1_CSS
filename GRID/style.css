@@ -1,0 +1,32 @@
+.container{
+    display: grid;
+    height :600px;
+    width: 800px;
+    border: 2px solid black;
+
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas :header header header header;
+
+
+
+}
+.item{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: rgb(16, 38, 212);
+    text-align: center;
+}
+.item1{
+    grid-area:auto
+    background-color: rgb(20, 32, 125);
+}
+
+.item2{
+    grid-area:auto
+    background-color: rgb(1, 27, 227);
+}
+.item3{
+    grid-area:auto;
+    background-color: rgb(29, 51, 215);
+}
