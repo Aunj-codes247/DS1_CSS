@@ -1,0 +1,16 @@
+h1{
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 6px;
+}
+.image{
+    text-align: center;
+}
+
+.image img{
+    height: 300px;
+    width: 300px;
+   
+
+}
